@@ -104,12 +104,13 @@
 
 ![image-20220620111449687](https://cdn.jsdelivr.net/gh/tisfeng/ImageBed@main/uPic/image-20220620111449687.png)
 
-友情推荐一下 [`Bob`](https://ripperhe.gitee.io/bob/#/)，非常好用，且还免费。
 
->  Bob 是一款 macOS 平台 **翻译** 和 **OCR** 软件。
+
+## 友情推荐
+
+[`Bob`](https://ripperhe.gitee.io/bob/#/) 是一款 macOS 平台 **翻译** 和 **OCR** 软件。 好用，且还免费。
 
 ![image-20220620150946277](https://cdn.jsdelivr.net/gh/tisfeng/ImageBed@main/uPic/image-20220620150946277.png)
-
 
 ## 感谢
 

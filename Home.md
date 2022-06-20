@@ -1,4 +1,4 @@
-## Easydict（易词典）介绍
+## Easydict（易词典）
 
 
 

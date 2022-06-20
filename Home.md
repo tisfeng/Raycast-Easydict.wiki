@@ -94,7 +94,7 @@
 
 下列申请教程来自 [`Bob`](https://ripperhe.gitee.io/bob/#/general/advance/service)， 跟随教程应该很快就能完成申请。 
 
-- [有道翻译](https://ripperhe.gitee.io/bob/#/service/translate/youdao)：服务需勾选 `文本翻译` 和 `语音合成`。（注：有道平台向每个账户赠送50元体验金，目测可免费使用 1 年以上。。）
+- [有道翻译](https://ripperhe.gitee.io/bob/#/service/translate/youdao)：服务需勾选 `文本翻译` 和 `语音合成`。（注：有道向每个账户赠送 50 元体验金，目测可免费使用 1 年以上）
 
 - [百度翻译](https://ripperhe.gitee.io/bob/#/service/translate/baidu)
 

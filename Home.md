@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/tisfeng/ImageBed/main/uPic/eudic-icon.png" height="128">
+  <h1 align="center">Easydict</h1>
+</p>
 ## Easydict（易词典）
 
 
@@ -109,7 +113,7 @@
 
 ## 友情推荐
 
-[`Bob`](https://ripperhe.gitee.io/bob/#/) 是一款 macOS 平台 **翻译** 和 **OCR** 软件。 好用，且还免费。
+[`Bob`](https://ripperhe.gitee.io/bob/#/) 是一款 macOS 平台 **翻译** 和 **OCR** 软件。 Bob 也许是 MacOS 平台上最好用的翻译应用，而且还免费！
 
 ![image-20220620150946277](https://cdn.jsdelivr.net/gh/tisfeng/ImageBed@main/uPic/image-20220620150946277.png)
 

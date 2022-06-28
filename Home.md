@@ -11,15 +11,11 @@
 </a>
 </p>
 
-
-
 ## Easydict（易词典）
-
-
 
 `Easydict` 是一个简洁易用的 Raycast 词典扩展，可轻松优雅地查找单词或翻译文本，特别针对英语和中文单词进行了优化。开箱即用，能自动识别输入的文本语言，目前支持有道词典查询，支持百度，腾讯，有道和彩云文本翻译。
 
-如果你觉得这个扩展还不错，请给个 [Star](https://github.com/tisfeng/Raycast-Easydict) ⭐️ 吧。
+如果觉得这个扩展还不错，就给个 [Star](https://github.com/tisfeng/Raycast-Easydict) ⭐️ 吧～
 
 ![easydict-1](https://cdn.jsdelivr.net/gh/tisfeng/ImageBed@main/uPic/easydict-1.png)
 

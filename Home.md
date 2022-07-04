@@ -10,15 +10,14 @@
     <img height="64" style="height: 64px" src="https://assets.raycast.com/isfeng/easydict/install_button@2x.png">
 </a>
 </p>
+
 ## Easydict（易词典）
 
-`Easydict` 是一个简洁易用的 Raycast 词典扩展，可轻松优雅地查找单词或翻译文本，特别针对英语和中文单词进行了优化。开箱即用，能自动识别输入的文本语言，目前支持有道词典查询，支持 **苹果🍎系统翻译**，百度，腾讯，有道和彩云翻译。
+`Easydict` 是一个简洁易用的 Raycast 词典扩展，可轻松优雅地查找单词或翻译文本，特别针对英语和中文单词进行了优化。开箱即用，能自动识别输入的文本语言，目前支持有道词典查询，支持**苹果🍎系统翻译**，百度，腾讯，有道和彩云翻译。
 
 如果觉得这个扩展还不错，给个 [Star](https://github.com/tisfeng/Raycast-Easydict) ⭐️ 支持一下吧～
 
 ![easydict-1](https://i.imgur.com/sjFLSQ4.jpg)
-
-
 
 ## 功能
 
@@ -34,22 +33,14 @@
 - [x] 支持同时显示多个翻译结果，目前支持百度，腾讯，有道和彩云翻译。
 
 下一步：
-
 - [ ] 支持更多词典 API，如同义词、反义词、金山词霸等。
 - [ ] 支持查看历史记录。
 
 ![easydict-2](https://i.imgur.com/L9aE9ke.jpg)
 
-
-
 ![easydict-3](https://i.imgur.com/ycKif2c.jpg)
 
-
-
 ![easydict-4](https://i.imgur.com/NOZgJtl.jpg)
-
-
-
 
 ---
 
@@ -59,21 +50,30 @@
 
 ![setting](https://i.imgur.com/KI9snFe.jpg)
 
-
 ### 偏好语言
 
 默认偏好语言为简体中文和英文。您可以根据自己的喜好进行更改。
 
 偏好语言有两个主要功能：
 
-<details>
-  <summary> 首先，它提高了输入文本语言自动识别的准确性。 </summary>
+<details><summary> 首先，它提高了输入文本语言自动识别的准确性。 </summary>
+
+<p>
+
 在自动识别过程中，偏好语言将按顺序优先。这是因为一些单词可能同时代表多种语言，自动识别程序无法按预期工作。在大多数情况下，输入文本的自动识别功能都能正常工作，只有极少数特殊情况除外。例如，有道翻译会自动将英语单词 `heel` 识别为荷兰语，然后翻译结果就不是我们所期望的。此时，如果您的 `Easydict` 偏好语言包含英语，它将首先被识别为英语并正确翻译。
+
+</p>
+
 </details>
 
-<details>
-  <summary> 其次，它用于确认目标翻译语言。 </summary>
+<details> <summary> 其次，它用于确认目标翻译语言。 </summary>
+
+<p>
+
 例如，如果您任意输入一个句子，它将被翻译成第一种偏好语言。如果输入句子自动识别的语言与第一种偏好语言相同，它将自动翻译为第二种偏好语言。
+
+</p>
+
 </details>
 
 
@@ -86,35 +86,50 @@
 
 ### 划词查询
 
-<details>
-	<summary> 自动查询最前面应用程序选定的文本，默认开启。 </summary> 
-为了更好地配合划词查询功能，建议为 `Easydic` 设置一个快捷键，例如 `Shift + Cmd + E`，这样在鼠标取词后，您可以直接通过快捷键唤醒 `Easydic` 查词，这将非常流畅和优雅。
+<details> <summary> 自动查询最前面应用程序选定的文本，默认开启。 </summary> 
+
+<p>
+
+为了更好地配合划词查询功能，建议为 `Easydict` 设置一个快捷键，例如 `Shift + Cmd + E`，这样在鼠标取词后，您可以直接通过快捷键唤醒 `Easydict` 查词，这将非常流畅和优雅。
+
+</p>
+
 </details>
 
 ### 自动播放单词发音
 
-<details>
-	<summary> 查询单词后自动播放单词语音，默认关闭。 </summary> 
+<details> <summary> 查询单词后自动播放单词语音，默认关闭。 </summary> 
+
+<p>
+
 注意，当该选项开始时，仅当查询的内容被判定为 `is_Word` 时才会自动播放语音，例如 `good`, `look for`, `查询` 等。 其他查询内容，可通过快捷键 `Cmd + S` 播放语音。
 播放语音的内容：英语单词优先采用在线的有道词典发音，其他则使用有道翻译的 TTS 服务。长文本播放使用 say 命令。
+
+</p>
+
 </details>
 
 ### 选择目标翻译语言
 
-<details>
-  <summary> 指定目标翻译语言功能。默认关闭。 </summary>
+<details> <summary> 指定目标翻译语言功能。默认关闭。 </summary>
+
+<p>
+
 默认情况下，扩展将自动选择偏好语言作为目标翻译语言，但有时如果您想手动指定某一种语言作为目标语言，您可以在偏好设置页打开 `选择目标翻译语言` 选项，然后您就可以在操作面板中临时选择另一种目标语言。
+
+</p>
+
 </details>
+
 ### 苹果🍎系统翻译
 
-`Easydic` 支持 MacOS 系统翻译，需搭配快捷指令食用，详情请看 [如何在 Easydict 中使用 macOS 苹果系统翻译？](https://github.com/tisfeng/Raycast-Easydict/wiki/%E5%A6%82%E4%BD%95%E5%9C%A8-Easydict-%E4%B8%AD%E4%BD%BF%E7%94%A8-macOS-%F0%9F%8D%8E-%E7%B3%BB%E7%BB%9F%E7%BF%BB%E8%AF%91%EF%BC%9F)
+`Easydict` 支持 MacOS 系统翻译，需搭配快捷指令食用，详情请看 [如何在 Easydict 中使用 macOS 苹果系统翻译？](https://github.com/tisfeng/Raycast-Easydict/wiki/%E5%A6%82%E4%BD%95%E5%9C%A8-Easydict-%E4%B8%AD%E4%BD%BF%E7%94%A8-macOS-%F0%9F%8D%8E-%E7%B3%BB%E7%BB%9F%E7%BF%BB%E8%AF%91%EF%BC%9F)
 
 ### 翻译服务
 
 为了便于使用，我们提供了一些内置翻译服务的 appId 和 appKey，但这些服务本身是有请求频率限制的。如果许多人同时使用它们，它可能会变慢甚至停止。因此，为了获得更好的使用体验，您最好申请自己的 appId 和 appKey，替换内置的服务。
 
 别担心，这些翻译服务有免费配额。一般来说个人使用足够了。 
-
 
 
 下列申请教程来自 [`Bob`](https://ripperhe.gitee.io/bob/#/general/advance/service)， 跟随教程应该很快就能完成申请。 
@@ -130,7 +145,6 @@
 ![image-20220620111449687](https://cdn.jsdelivr.net/gh/tisfeng/ImageBed@main/uPic/image-20220620111449687.png)
 
 
-
 ## 友情推荐
 
 [`Bob`](https://ripperhe.gitee.io/bob/#/) 是一款 macOS 平台 **翻译** 和 **OCR** 软件。 Bob 也许是 MacOS 平台上最好用的翻译应用，而且还免费！
@@ -139,6 +153,6 @@
 
 ## 感谢
 
-这个项目的灵感来自 [raycast-Parrot](https://github.com/Haojen/raycast-Parrot) 和 [Bob](https://github.com/ripperhe/Bob)，且初始版本是以 [raycast-Parrot](https://github.com/Haojen/raycast-Parrot) 为基础而开发的。`Easydic` 改进了许多 UI 显示，添加了更实用的功能，删除了一些复杂或不适当的操作，并对原始项目进行了大量优化和改进。
+这个项目的灵感来自 [raycast-Parrot](https://github.com/Haojen/raycast-Parrot) 和 [Bob](https://github.com/ripperhe/Bob)，且初始版本是以 [raycast-Parrot](https://github.com/Haojen/raycast-Parrot) 为基础而开发的。`Easydict` 改进了许多 UI 显示，添加了更实用的功能，删除了一些复杂或不适当的操作，并对原始项目进行了大量优化和改进。
 
 最后，欢迎所有对这个项目感兴趣的人来提 issue 和 PR，该项目目前还处在快速发展阶段，任何实用的建议或是有趣的想法都是可以的，不保证一定会接受，但一定会考虑。另外，如果是提交 PR 的话，建议可以先开一个 issue 简单描述一下工作内容，避免 PR 内容与我目前正在开发的特性冲突，感谢。

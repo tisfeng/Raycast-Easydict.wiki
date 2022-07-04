@@ -1,9 +1,7 @@
 
 > 此功能为实验性功能，可能不太稳定，甚至不一定能用。😅
 
-
-
-![easydict](https://raw.githubusercontent.com/tisfeng/ImageBed/main/uPic/easydict%202022-07-03%20at%2023.36.01.png)
+![easydict-3](https://i.imgur.com/hnWeldK.jpg)
 
 ## 系统要求
 

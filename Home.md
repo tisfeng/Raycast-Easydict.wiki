@@ -40,9 +40,15 @@
 
 ![easydict-2](https://i.imgur.com/L9aE9ke.jpg)
 
-![easydict-3](https://i.imgur.com/b1lzdlA.jpg)
 
-![easydict-4](https://i.imgur.com/Ji8RKD5.jpg)
+
+![easydict-3](https://i.imgur.com/ycKif2c.jpg)
+
+
+
+![easydict-4](https://i.imgur.com/NOZgJtl.jpg)
+
+
 
 
 ---

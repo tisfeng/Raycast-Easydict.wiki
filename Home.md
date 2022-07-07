@@ -15,8 +15,6 @@
 
 `Easydict` 是一个简洁易用的 Raycast 词典扩展，可轻松优雅地查找单词或翻译文本，特别针对英语和中文单词进行了优化。开箱即用，能自动识别输入的文本语言，目前支持有道词典查询，支持**苹果🍎系统翻译**，百度，腾讯，有道和彩云翻译。
 
-如果觉得这个扩展还不错，给个 [Star](https://github.com/tisfeng/Raycast-Easydict) ⭐️ 支持一下吧～
-
 ![easydict-1](https://i.imgur.com/sjFLSQ4.jpg)
 
 ## 功能
@@ -35,6 +33,8 @@
 下一步：
 - [ ] 支持更多词典 API，如同义词、反义词、金山词霸等。
 - [ ] 支持查看历史记录。
+
+**_如果觉得这个扩展还不错，给个 [Star](https://github.com/tisfeng/Raycast-Easydict) ⭐️ 支持一下吧～_**
 
 ![easydict-2](https://i.imgur.com/L9aE9ke.jpg)
 

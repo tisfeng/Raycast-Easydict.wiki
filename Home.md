@@ -24,7 +24,7 @@
 - [x] 提供丰富的单词查询信息，包括基本翻译，包含该单词的考试类型，发音，多种词性和解释，形式和时态，网络翻译和网络短语。
 - [x] 支持划词搜索查询，默认启用。
 - [x] 支持打开 [欧路词典](https://www.eudic.net/v4/en/app/eudic) 快速查找单词（若电脑上有安装）。
-- [x] 支持快速搜索在线词典翻译，支持欧路词典、有道词典和谷歌翻译。
+- [x] 支持快速搜索在线词典翻译，支持欧路词典、有道词典和谷歌翻译，使用 `Cmd + K` 查看动作列表。
 - [x] 支持文本合成语音（TTS）。
 - [x] 支持快捷方式 `Cmd + S` 快速播放查询词的发音。
 - [x] 支持 MacOS 系统翻译。详情请看 [如何在 Easydict 中使用 macOS 🍎 系统翻译？](https://github.com/tisfeng/Raycast-Easydict/wiki/%E5%A6%82%E4%BD%95%E5%9C%A8-Easydict-%E4%B8%AD%E4%BD%BF%E7%94%A8-macOS-%F0%9F%8D%8E-%E7%B3%BB%E7%BB%9F%E7%BF%BB%E8%AF%91%EF%BC%9F)
@@ -101,13 +101,18 @@
 <details> <summary> 查询单词后自动播放单词语音，默认关闭。 </summary> 
 
 <p>
-
 注意，当该选项开始时，仅当查询的内容被判定为 `is_Word` 时才会自动播放语音，例如 `good`, `look for`, `查询` 等。 其他查询内容，可通过快捷键 `Cmd + S` 播放语音。
 播放语音的内容：英语单词优先采用在线的有道词典发音，其他则使用有道翻译的 TTS 服务。长文本播放使用 say 命令。
 
 </p>
 
 </details>
+
+
+
+使用快捷键 `Cmd + S` 播放查询单词发音。
+
+![log_action的副本](https://raw.githubusercontent.com/tisfeng/ImageBed/main/uPic/log_action的副本.png)
 
 ### 选择目标翻译语言
 

@@ -61,7 +61,7 @@
 | 语言         |  有道翻译  |  DeepL |  🍎系统翻译  |  百度翻译  |  腾讯翻译  |  彩云小译  |
 | :---------- | :-------: | :----: | :--------: | :-------: | :------: | :-------: |
 | 中文（简体）  |    ✅     |   ✅   |     ✅     |    ✅     |    ✅     |    ✅     |
-| 中文（繁体）  |    ✅     |   ❌   |     ✅     |    ✅     |    ✅     |    ❌     |
+| 中文（繁体）  |    ✅     |   ⚠️   |     ⚠️     |    ✅     |    ✅     |    ⚠️   |
 | 英语         |    ✅     |   ✅   |     ✅     |    ✅     |    ✅     |    ✅     |
 | 日语         |    ✅     |   ✅   |     ✅     |    ✅     |    ✅     |    ✅     |
 | 韩语         |    ✅     |   ❌   |     ✅     |    ✅     |    ✅     |    ❌     |
@@ -83,6 +83,8 @@
 | 芬兰语       |    ✅     |   ✅   |     ❌     |    ✅     |    ❌     |    ❌     |
 | 波兰语       |    ✅     |   ✅   |     ❌     |    ✅     |    ❌     |    ❌     |
 | 捷克语       |    ✅     |   ✅   |     ❌     |    ✅     |    ❌     |    ❌     |
+
+> 注意：⚠️表示不支持将源语言翻译为繁体中文，如 DeepL。若输入繁体中文进行翻译，将被视为简体中文。
 
 ### 偏好语言
 
@@ -174,6 +176,7 @@
 
 </details>
 
+
 ### 苹果🍎系统翻译
 
 `Easydict` 支持 MacOS 系统翻译，需搭配快捷指令食用，详情请看 [如何在 Easydict 中使用 macOS 苹果系统翻译？](https://github.com/tisfeng/Raycast-Easydict/wiki/%E5%A6%82%E4%BD%95%E5%9C%A8-Easydict-%E4%B8%AD%E4%BD%BF%E7%94%A8-macOS-%F0%9F%8D%8E-%E7%B3%BB%E7%BB%9F%E7%BF%BB%E8%AF%91%EF%BC%9F)
@@ -198,10 +201,11 @@
 
 ![image-20220620111449687](https://cdn.jsdelivr.net/gh/tisfeng/ImageBed@main/uPic/image-20220620111449687.png)
 
-
 ## 友情推荐
 
-[`Bob`](https://ripperhe.gitee.io/bob/#/) 是一款 macOS 平台 **翻译** 和 **OCR** 软件。 Bob 也许是 MacOS 平台上最好用的翻译应用，而且还免费！
+[`Bob`](https://ripperhe.gitee.io/bob/#/) 是一款 macOS 平台 **翻译** 和 **OCR** 软件。 Bob 或许是 MacOS 平台上最好用的翻译应用，而且还免费！
+
+> 更新：Bob 目前已上架 Mac App Store，欢迎尝试支持 [Bob - 翻译和 OCR 工具](https://apps.apple.com/us/app/bob-%E7%BF%BB%E8%AF%91%E5%92%8C-ocr-%E5%B7%A5%E5%85%B7/id1630034110?l=zh&mt=12)
 
 ![image-20220620150946277](https://cdn.jsdelivr.net/gh/tisfeng/ImageBed@main/uPic/image-20220620150946277.png)
 

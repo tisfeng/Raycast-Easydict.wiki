@@ -36,7 +36,7 @@ https://www.icloud.com/shortcuts/776f8a1d8e43471885e8a505eb9a9deb
 
 > https://www.icloud.com/shortcuts/bcab14b7f0674150b348570d27082ec0
 
-![setting](https://i.imgur.com/TeQDAVE.jpg)
+![setting](https://raw.githubusercontent.com/tisfeng/ImageBed/main/uPic/TeQDAVE.jpg)
 
 ## 参考·感谢
 

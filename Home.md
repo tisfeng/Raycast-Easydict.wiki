@@ -40,9 +40,12 @@
 
 ![easydict-2](https://i.imgur.com/L9aE9ke.jpg)
 
-![easydict-3](https://i.imgur.com/ycKif2c.jpg)
+![easydict-3](https://raw.githubusercontent.com/tisfeng/ImageBed/c93edb20a2655ba2b1d29c475bdf39ca8e4cfd13/uPic/easydict-3.png)
 
-![easydict-4](https://i.imgur.com/NOZgJtl.jpg)
+![easydict-4](https://raw.githubusercontent.com/tisfeng/ImageBed/c393f8bbb9e4a332e0058854494a08bd1e1bdc08/uPic/easydict-4.png)
+
+![easydict-5](https://raw.githubusercontent.com/tisfeng/ImageBed/c393f8bbb9e4a332e0058854494a08bd1e1bdc08/uPic/easydict-5.png)
+
 
 ---
 
@@ -50,7 +53,7 @@
 
 实际上，你不需要做任何额外设置它就能工作得很好。 以下是进阶文档，面向那些希望更好地使用 `Easydict` 或想了解该扩展工作原理的用户。
 
-![setting](https://i.imgur.com/KI9snFe.jpg)
+![setting](https://raw.githubusercontent.com/tisfeng/ImageBed/main/uPic/iShot_2022-07-16_18.57.16.png)
 
 ### 翻译语言支持
 

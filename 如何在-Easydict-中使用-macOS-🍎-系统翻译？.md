@@ -2,7 +2,7 @@
 
 > 此功能为实验性功能，可能不太稳定，甚至不一定能用。😅
 
-![easydict-3](https://i.imgur.com/hnWeldK.jpg)
+![apple-translate-screenshot](https://raw.githubusercontent.com/tisfeng/ImageBed/main/uPic/apple-translate-screenshot.png)
 
 ## 系统要求
 

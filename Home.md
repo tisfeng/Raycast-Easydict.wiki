@@ -14,7 +14,7 @@
 
 ## Easydict（易词典）
 
-`Easydict` 是一个简洁易用的 Raycast 词典扩展，可轻松优雅地查找单词或翻译文本，特别针对英语和中文单词进行了优化。开箱即用，能自动识别输入的文本语言，目前支持有道词典查询，支持**苹果🍎系统翻译**，百度，腾讯，有道和彩云翻译。
+`Easydict` 是一个简洁易用的 Raycast 词典扩展，可轻松优雅地查找单词或翻译文本，特别针对英语和中文单词进行了优化。开箱即用，能自动识别输入的文本语言，目前支持有道词典查询，支持**苹果🍎系统翻译**，DeepL, 百度，腾讯，有道和彩云翻译。
 
 ![easydict-1](https://i.imgur.com/sjFLSQ4.jpg)
 
@@ -28,6 +28,7 @@
 - [x] 支持快速搜索在线词典翻译：欧路词典、有道词典和谷歌翻译，使用 `Cmd + K` 查看动作列表。
 - [x] 支持自动播放单词发音，可在设置中开启。使用 `Cmd + S` 手动播放单词发音。
 - [x] 支持有道文本合成语音（TTS）。
+- [x] 支持手动排序翻译显示结果。
 - [x] 支持 MacOS 系统翻译。详情请看 [如何在 Easydict 中使用 macOS 🍎 系统翻译？](https://github.com/tisfeng/Raycast-Easydict/wiki/%E5%A6%82%E4%BD%95%E5%9C%A8-Easydict-%E4%B8%AD%E4%BD%BF%E7%94%A8-macOS-%F0%9F%8D%8E-%E7%B3%BB%E7%BB%9F%E7%BF%BB%E8%AF%91%EF%BC%9F)
 
 下一步：
@@ -126,13 +127,28 @@
 
 </details>
 
+
+### 手动排序翻译显示结果。
+
+<details> <summary> 你可以按照自己的偏好对翻译结果显示进行排序，默认是 DeepL,Apple,Baidu,Tencent,Youdao,Caiyun。 </summary>
+
+<p>
+
+名称大小写不敏感，使用逗号分隔开，例如：`deepl,apple,baidu,tencent,youdao,caiyun`。也可仅指定部分排序，如：`apple,tencent`，这时程序实际排序是：`apple,tencent,deepl,baidu,youdao,caiyun`。
+> 注意：以上排序是总体排序，若某项翻译服务未开启，排序会自动忽略。
+
+</p>
+
+</details>
+
 ### 苹果🍎系统翻译
 
 `Easydict` 支持 MacOS 系统翻译，需搭配快捷指令食用，详情请看 [如何在 Easydict 中使用 macOS 苹果系统翻译？](https://github.com/tisfeng/Raycast-Easydict/wiki/%E5%A6%82%E4%BD%95%E5%9C%A8-Easydict-%E4%B8%AD%E4%BD%BF%E7%94%A8-macOS-%F0%9F%8D%8E-%E7%B3%BB%E7%BB%9F%E7%BF%BB%E8%AF%91%EF%BC%9F)
 
+
 ### 翻译服务
 
-为了便于使用，我们提供了一些内置翻译服务的 appId 和 appKey，但这些服务本身是有请求频率限制的。如果许多人同时使用它们，它可能会变慢甚至停止。因此，为了获得更好的使用体验，您最好申请自己的 appId 和 appKey，替换内置的服务。
+为了方便使用，我们提供了一些内置翻译服务的 appId 和 appKey，但这些服务本身是有请求频率限制的。如果许多人同时使用它们，它可能会变慢甚至停止。因此，为了获得更好的使用体验，您最好申请自己的 appId 和 appKey，替换内置的服务。
 
 别担心，这些翻译服务有免费配额。一般来说个人使用足够了。 
 

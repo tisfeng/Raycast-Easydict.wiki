@@ -58,7 +58,7 @@
 
 ### 翻译语言支持
 
-当前支持 22 种翻译语言: 简体中文，繁体中文，英语，日语，韩语，法语，西班牙语，葡萄牙语，意大利语，德语，俄语，阿拉伯语，瑞典语，罗马尼亚语，泰语，斯洛伐克语，荷兰语，匈牙利语，希腊语，丹麦语，芬兰语，波兰语，捷克语。
+当前支持 23 种翻译语言: 简体中文，繁体中文，英语，日语，韩语，法语，西班牙语，葡萄牙语，意大利语，德语，俄语，阿拉伯语，瑞典语，罗马尼亚语，泰语，斯洛伐克语，荷兰语，匈牙利语，希腊语，丹麦语，芬兰语，波兰语，捷克语。
 
 各项翻译服务支持的语言详情如下：
 
@@ -193,21 +193,21 @@
 别担心，这些翻译服务有免费配额。一般来说个人使用足够了。 
 
 
-下列申请教程来自 [`Bob`](https://ripperhe.gitee.io/bob/#/general/advance/service)， 跟随教程应该很快就能完成申请。 
+下列申请教程来自 [`Bob`](https://v0.bobtranslate.com/#/general/advance/service)， 跟随教程应该很快就能完成申请。 
 
-- [有道翻译](https://ripperhe.gitee.io/bob/#/service/translate/youdao)：服务需勾选 `文本翻译` 和 `语音合成`。（注：有道向每个账户赠送 50 元体验金，目测可免费使用 1 年以上～）
+- [有道翻译](https://v0.bobtranslate.com/#/service/translate/youdao)：服务需勾选 `文本翻译` 和 `语音合成`。（注：有道向每个账户赠送 50 元体验金，目测可免费使用 1 年以上～）
 
-- [百度翻译](https://ripperhe.gitee.io/bob/#/service/translate/baidu)
+- [百度翻译](https://v0.bobtranslate.com/#/service/translate/baidu)
 
-- [腾讯翻译](https://ripperhe.gitee.io/bob/#/service/translate/tencent)
+- [腾讯翻译](https://v0.bobtranslate.com/#/service/translate/tencent)
 
-- [彩云小译](https://ripperhe.gitee.io/bob/#/service/translate/caiyun)
+- [彩云小译](https://v0.bobtranslate.com/#/service/translate/caiyun)
 
 ![image-20220620111449687](https://cdn.jsdelivr.net/gh/tisfeng/ImageBed@main/uPic/image-20220620111449687.png)
 
 ## 友情推荐
 
-[`Bob`](https://ripperhe.gitee.io/bob/#/) 是一款 macOS 平台 **翻译** 和 **OCR** 软件。 Bob 或许是 MacOS 平台上最好用的翻译应用，而且还免费！
+[`Bob`](https://v0.bobtranslate.com/#/) 是一款 macOS 平台 **翻译** 和 **OCR** 软件。 Bob 或许是 MacOS 平台上最好用的翻译应用，而且还免费！
 
 > 更新：Bob 目前已上架 Mac App Store，欢迎尝试支持 [Bob - 翻译和 OCR 工具](https://apps.apple.com/us/app/bob-%E7%BF%BB%E8%AF%91%E5%92%8C-ocr-%E5%B7%A5%E5%85%B7/id1630034110?l=zh&mt=12)
 
